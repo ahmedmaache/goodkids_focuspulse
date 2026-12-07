@@ -1,0 +1,6 @@
+{
+  "name": "FocusPulse",
+  "description": "Offline-first Pomodoro & Deep Work focus timer with task tagging, local analytics, and persistent background timer service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
